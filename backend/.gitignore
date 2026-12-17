@@ -1,0 +1,6 @@
+node_modules
+.env
+public/profile_images/*
+!public/profile_images/.gitkeep
+public/service_images/*
+!public/service_images/.gitkeep
